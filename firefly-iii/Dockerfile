@@ -3,7 +3,7 @@ ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base/amd64:9.5.0
 FROM $BUILD_FROM
 
 # Default ENV
-ENV FIREFLY_VERSION=6.7.24
+ENV FIREFLY_VERSION=v6.7.24
 
 # Setup base
 # hadolint ignore=DL3008,DL4006
